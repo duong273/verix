@@ -4,22 +4,29 @@
 
 [![License: BSL-1.1](https://img.shields.io/badge/license-BSL--1.1-blue.svg)](LICENSE.md)
 
-> This project is licensed under the **Business Source License 1.1 [BSL-1.1](LICENSE.md)** – see `LICENSE.md` for details.
+> 💼 This project is licensed under the **Business Source License 1.1 [BSL-1.1](LICENSE.md)** – see `LICENSE.md` for details.
+
 > 💼 **Bản quyền thương mại theo giấy phép [BSL-1.1](LICENSE.md)** - xem `LICENSE.md` để biết thêm chi tiết
 
 **Verix** is a new blockchain protocol optimized for energy, storage, and verification efficiency. It is designed to be eco-friendly while delivering sustainable value to participants.
+
 **Verix** là một giao thức blockchain mới tối ưu về năng lượng, lưu trữ và hiệu quả xác minh, được thiết kế để vừa thân thiện với môi trường vừa tạo ra giá trị bền vững cho người tham gia.
 
 ## 🚀 Overview / Giới thiệu
 
 Most current blockchain systems either consume too much energy (Proof of Work), or require high collateral and introduce centralization (Proof of Stake). **Verix** proposes a new model with key innovations:
+
 Hầu hết các hệ thống blockchain hiện tại hoặc tiêu tốn quá nhiều năng lượng (Proof of Work), hoặc yêu cầu tài sản thế chấp cao và tạo ra sự tập trung (Proof of Stake). **Verix** đề xuất một mô hình mới với các đặc điểm:
 
 - **Anonymous Random Validation**: Randomly select nodes willing to act as validators, perform parallel anonymous verification. Results are compared to ensure consensus.
+
   **Xác minh ngẫu nhiên ẩn danh**: Chọn ngẫu nhiên các node sẵn sàng làm validator để thực hiện xác minh song song và ẩn danh. Kết quả được so sánh và kiểm tra tính đồng thuận.
 - **Leverage Idle Resources**: Validators only join when system resources (CPU, RAM) are idle, saving energy and improving hardware utilization.
+
   **Tận dụng tài nguyên nhàn rỗi**: Validator chỉ tham gia khi tài nguyên hệ thống (CPU, RAM) đang rảnh, giúp tiết kiệm năng lượng và tăng hiệu suất sử dụng phần cứng.
+  
 - **Efficient Distributed Storage**: Storage nodes are rewarded for maintaining data, using pruning, compression and summarization to reduce load.
+
   **Lưu trữ phân tán tiết kiệm**: Các node lưu trữ được thưởng để duy trì dữ liệu với chiến lược giảm tải dung lượng qua thời gian (chẳng hạn như tóm tắt, nén, pruning…).
 
 ## 📦 Key Features / Tính năng chính
@@ -33,6 +40,7 @@ Hầu hết các hệ thống blockchain hiện tại hoặc tiêu tốn quá nh
 ## 📜 License / Giấy phép
 
 This project is released under the [Business Source License (BSL) 1.1](./LICENSE.md).
+
 Dự án được phát hành theo giấy phép [Business Source License (BSL) 1.1](./LICENSE.md).
 
 - ✅ You can freely use it for non-commercial purposes / Bạn được **miễn phí sử dụng** cho mục đích phi thương mại.
@@ -52,11 +60,13 @@ cd verix
 ## 🤝 Contributions / Góp ý & Đóng góp
 
 All suggestions, edits, and contributions are welcome. Send a Pull Request or open an Issue.
+
 Mọi đề xuất, chỉnh sửa và đóng góp đều được chào đón. Hãy gửi Pull Request hoặc mở Issue.
 
 ## 💰 Funding & Collaboration / Gọi vốn & Hợp tác
 
 We are looking for:
+
 Chúng tôi đang tìm kiếm:
 
 ✅ Angel investors or VCs interested in eco/green Web3 / Nhà đầu tư thiên thần hoặc quỹ đầu tư mạo hiểm quan tâm đến Web3 xanh/bảo vệ môi trường
@@ -65,5 +75,5 @@ Chúng tôi đang tìm kiếm:
 
 ✅ Testers and early stakers / Cộng đồng tester và người tham gia staking
 
-Contact us: [Verix.top](https://github.com/duong273/verix)
-Liên hệ: [Verix.top](https://github.com/duong273/verix)
+Contact us: [Verix](https://github.com/duong273/verix)
+Liên hệ: [Verix](https://github.com/duong273/verix)
